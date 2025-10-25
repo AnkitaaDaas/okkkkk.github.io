@@ -1,0 +1,56 @@
+/* body {
+  margin: 0;
+  padding: 0;
+  background: #f0f8ff;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  overflow: hidden;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 50px;
+  color: #ff69b4;
+}
+
+/* Ghost style */
+/* .ghost {
+  position: fixed;
+  width: 100px;
+  transition: transform 0.5s ease;
+  cursor: pointer;
+} */ 
+body {
+  margin: 0;
+  padding: 0;
+  background: #f0f8ff;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  overflow: hidden;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 50px;
+  color: #ff69b4;
+}
+/* 
+.ghost {
+  position: fixed;
+  width: 100px;
+  height: auto; /* keep original aspect initially */
+  /* transition: all 2s ease;
+  cursor: pointer;
+  z-index: 9999;
+  object-fit: cover; this makes it fill container when stretched
+} */ 
+ .ghost {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover; /* Ensures it fills the screen nicely */
+  cursor: pointer;
+  z-index: 9999;
+  transition: opacity 1s ease; /* optional fade effect */
+}
+
