@@ -1,56 +1,54 @@
-/* body {
-  margin: 0;
-  padding: 0;
-  background: #f0f8ff;
-  font-family: 'Comic Sans MS', cursive, sans-serif;
-  overflow: hidden;
-  text-align: center;
-}
-
-h1 {
-  margin-top: 50px;
-  color: #ff69b4;
-}
-
-/* Ghost style */
-/* .ghost {
-  position: fixed;
-  width: 100px;
-  transition: transform 0.5s ease;
-  cursor: pointer;
-} */ 
 body {
   margin: 0;
   padding: 0;
-  background: #f0f8ff;
+  background: linear-gradient(135deg, #ffe6f9, #c8f4ff);
   font-family: 'Comic Sans MS', cursive, sans-serif;
-  overflow: hidden;
+  overflow-x: hidden;
   text-align: center;
 }
 
-h1 {
-  margin-top: 50px;
-  color: #ff69b4;
+.message {
+  margin-top: 15vw;
+  color: #ff1493;
+  font-size: 6vw; /* responsive font */
+  animation: fadeIn 2s ease-in-out;
 }
-/* 
+
+.sub {
+  color: #ff69b4;
+  font-size: 4vw; /* responsive font */
+  animation: fadeIn 3s ease-in-out 1s forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.sticker {
+  position: absolute;
+  width: 12vw; /* scales on screen size */
+  max-width: 60px;
+  animation: float 5s infinite ease-in-out;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-20vw); }
+  100% { transform: translateY(0); }
+}
+
 .ghost {
-  position: fixed;
-  width: 100px;
-  height: auto; /* keep original aspect initially */
-  /* transition: all 2s ease;
-  cursor: pointer;
-  z-index: 9999;
-  object-fit: cover; this makes it fill container when stretched
-} */ 
- .ghost {
   position: fixed;
   top: 0;
   left: 0;
   width: 100vw;
   height: 100vh;
-  object-fit: cover; /* Ensures it fills the screen nicely */
+  object-fit: cover; /* fills screen nicely */
   cursor: pointer;
   z-index: 9999;
-  transition: opacity 1s ease; /* optional fade effect */
+  transition: opacity 1s ease;
 }
 
+ 
